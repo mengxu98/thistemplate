@@ -7,5 +7,9 @@
 ^CRAN-SUBMISSION$
 ^cran-comments\.md$
 ^\.vscode$
-^DIRECTNET$
+^\.claude$
+^\.codex$
+^\.codegraph$
+^\.env$
 ^docs$
+^pkgdown$

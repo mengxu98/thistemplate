@@ -1,15 +1,13 @@
-# ---- Default .gitignore From grkmisc ----
 .Rproj.user
 .Rhistory
+.Rapp.history
 .RData
 .DS_Store
 
-# History files
-.Rhistory
-.Rapp.history
-
-# RStudio files
-.Rproj.user/
-
 /pkgdown/
 docs
+
+.claude
+.codex
+.codegraph
+.env

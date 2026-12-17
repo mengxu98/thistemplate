@@ -9,9 +9,7 @@ template:
 navbar:
   structure:
     left:
-    - articles
     - reference
-    - tutorials
     - news
     right:
     - search

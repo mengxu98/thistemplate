@@ -96,7 +96,9 @@ use_thistemplate <- function() {
       yaml_content$template$bootstrap <- 5
     }
 
-    if (!is.null(yaml_content$navbar) && !is.null(yaml_content$navbar$structure)) {
+    if (
+      !is.null(yaml_content$navbar) && !is.null(yaml_content$navbar$structure)
+    ) {
       right <- yaml_content$navbar$structure$right
       if (is.null(right)) {
         right <- character()
