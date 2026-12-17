@@ -1,7 +1,7 @@
 Package: thistemplate
 Title: Template for pkgdown
 Version: 0.0.8
-Date: 2026-10-18
+Date: 2026-12-17
 Authors@R:
     person("Meng", "Xu", , "mengxu98@qq.com", role = c("aut", "cre"), comment = c(ORCID = "0000-0002-8300-1054"))
 Description: This package provides a template for pkgdown.
@@ -11,9 +11,9 @@ URL: https://github.com/mengxu98/thistemplate,
 BugReports: https://github.com/mengxu98/thistemplate/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
-RoxygenNote: 7.3.3
 Suggests:
     cli,
     desc,
     yaml
 Config/Needs/website: mengxu98/thistemplate
+Config/roxygen2/version: 8.1.2
