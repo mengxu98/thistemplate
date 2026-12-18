@@ -28,12 +28,6 @@ body {
   color: black !important;
 }
 
-.template-home img.logo {
-  width: 110px !important;
-  margin-right: -20px; // right margin - negative to extend beyond boundary
-  float: right;
-}
-
 .template-home .page-header {
   min-height: 75px !important;
 }
@@ -431,19 +425,27 @@ h6 {
 // package logo
 img.logo {
   float: right;
-  width: 100px;
   margin-left: 30px;
-  margin-right: -20px;
+  margin-right: 0;
 }
 
-@include media-breakpoint-down(sm) {
-  img.logo {
-    width: 80px;
-  }
+.template-home img.logo,
+img.logo {
+  width: 80px;
 }
+
 // line up h1 border-bottom with corner of hexagon
 // values determined empirically
 @include media-breakpoint-up(sm) {
+  img.logo {
+    width: 100px;
+    margin-right: -20px;
+  }
+
+  .template-home img.logo {
+    width: 110px;
+  }
+
   .page-header {
     min-height: 88px;
   }
