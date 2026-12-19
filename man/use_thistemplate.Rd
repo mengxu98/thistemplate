@@ -6,12 +6,15 @@
 \usage{
 use_thistemplate()
 }
+\value{
+Invisibly returns \code{TRUE} after updating the package configuration.
+}
 \description{
 This function automatically sets up the \code{thistemplate} theme for your package's pkgdown site.
 It will:
 \enumerate{
 \item Create or update \verb{_pkgdown.yml} with the necessary template configuration
 \item Add \code{thistemplate} to the \code{Config/Needs/website} field in DESCRIPTION
-\item Automatically extract author and GitHub URL from \code{DESCRIPTION} file
+\item Use the package's GitHub URL when available
 }
 }
