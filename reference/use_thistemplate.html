@@ -3,13 +3,13 @@
 It will:
 Create or update _pkgdown.yml with the necessary template configuration
 Add thistemplate to the Config/Needs/website field in DESCRIPTION
-Automatically extract author and GitHub URL from DESCRIPTION file
+Use the package's GitHub URL when available
 
 "><meta property="og:description" content="This function automatically sets up the thistemplate theme for your package's pkgdown site.
 It will:
 Create or update _pkgdown.yml with the necessary template configuration
 Add thistemplate to the Config/Needs/website field in DESCRIPTION
-Automatically extract author and GitHub URL from DESCRIPTION file
+Use the package's GitHub URL when available
 
 "><meta property="og:image" content="https://mengxu98.github.io/thistemplate/logo.svg"></head><body>
     <a href="#main" class="visually-hidden-focusable">Skip to contents</a>
@@ -54,7 +54,7 @@ Automatically extract author and GitHub URL from DESCRIPTION file
     <p>This function automatically sets up the <code>thistemplate</code> theme for your package's pkgdown site.
 It will:</p><ol><li><p>Create or update <code>_pkgdown.yml</code> with the necessary template configuration</p></li>
 <li><p>Add <code>thistemplate</code> to the <code>Config/Needs/website</code> field in DESCRIPTION</p></li>
-<li><p>Automatically extract author and GitHub URL from <code>DESCRIPTION</code> file</p></li>
+<li><p>Use the package's GitHub URL when available</p></li>
 </ol></div>
 
     <div class="section level2">
@@ -62,8 +62,13 @@ It will:</p><ol><li><p>Create or update <code>_pkgdown.yml</code> with the neces
     <div class="sourceCode"><pre class="sourceCode r"><code><span><span class="fu">use_thistemplate</span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
     </div>
 
+    <div class="section level2">
+    <h2 id="value">Value<a class="anchor" aria-label="anchor" href="#value"></a></h2>
+    <p>Invisibly returns <code>TRUE</code> after updating the package configuration.</p>
+    </div>
 
-  </main></div>
+  </main><aside class="col-md-3"><nav id="toc" aria-label="Table of contents"><h2>On this page</h2>
+    </nav></aside></div>
 
 
     <footer><div class="pkgdown-footer-left">

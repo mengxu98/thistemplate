@@ -9,10 +9,14 @@ package's pkgdown site. It will:
 2.  Add `thistemplate` to the `Config/Needs/website` field in
     DESCRIPTION
 
-3.  Automatically extract author and GitHub URL from `DESCRIPTION` file
+3.  Use the package's GitHub URL when available
 
 ## Usage
 
 ``` r
 use_thistemplate()
 ```
+
+## Value
+
+Invisibly returns `TRUE` after updating the package configuration.
