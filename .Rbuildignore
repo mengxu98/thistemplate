@@ -13,3 +13,11 @@
 ^\.env$
 ^docs$
 ^pkgdown$
+^renv$
+^renv/.*$
+^renv\.lock$
+^\.Rprofile$
+^tmp$
+^.*\.o$
+^.*\.so$
+^.*\.dll$
