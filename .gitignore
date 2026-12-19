@@ -5,6 +5,12 @@
 .DS_Store
 
 /pkgdown/
+.Rprofile
+.vscode/
+tmp/
+*.o
+*.so
+*.dll
 docs
 
 .claude

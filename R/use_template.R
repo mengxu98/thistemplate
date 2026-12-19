@@ -5,127 +5,59 @@
 #' It will:
 #' 1. Create or update `_pkgdown.yml` with the necessary template configuration
 #' 2. Add `thistemplate` to the `Config/Needs/website` field in DESCRIPTION
-#' 3. Automatically extract author and GitHub URL from `DESCRIPTION` file
+#' 3. Use the package's GitHub URL when available
 #'
 #' @md
+#'
+#' @return Invisibly returns `TRUE` after updating the package configuration.
+#' @importFrom cli cli_abort cli_alert_success
 #' @export
 use_thistemplate <- function() {
-  root_pkgdown <- "_pkgdown.yml"
-  if (file.exists(root_pkgdown)) {
-    pkgdown_path <- root_pkgdown
-  } else {
-    pkgdown_files <- list.files(
-      path = ".",
-      pattern = "_pkgdown\\.yml$",
-      recursive = TRUE,
-      full.names = TRUE
-    )
-
-    if (length(pkgdown_files) == 0) {
-      pkgdown_path <- root_pkgdown
-    } else {
-      inst_pkgdown <- pkgdown_files[grepl("inst/pkgdown", pkgdown_files)]
-      if (length(inst_pkgdown) > 0) {
-        pkgdown_path <- inst_pkgdown[1]
-      } else {
-        pkgdown_path <- pkgdown_files[1]
-        cli::cli_alert_warning(
-          "No {.file _pkgdown.yml} found in {.path root} or {.path inst/pkgdown}"
-        )
-      }
-    }
+  desc <- desc::description$new("DESCRIPTION")
+  paths <- c("_pkgdown.yml", "inst/pkgdown/_pkgdown.yml")
+  path <- if (file.exists(paths[1]) || !file.exists(paths[2])) paths[1] else paths[2]
+  site <- if (file.exists(path)) yaml::read_yaml(path) else list()
+  if (is.null(site)) site <- list()
+  if (!is.list(site) || !is.null(site$template) && !is.list(site$template)) {
+    cli_abort("Invalid template configuration in {.file {path}}")
   }
 
-  author_info <- desc::desc_get_author()
-  author <- gsub("^([^<]+).*$", "\\1", author_info)
-  author <- trimws(author)
-
-  github_url <- desc::desc_get_urls()
-  if (length(github_url) > 0) {
-    github_url <- github_url[grepl("github", github_url)]
-    if (length(github_url) > 0) {
-      github_url <- github_url[1]
-    }
-  } else {
-    cli::cli_alert_warning(
-      "No GitHub URL found in {.file DESCRIPTION}"
-    )
-    github_url <- NULL
+  defaults <- list(bootstrap = 5, `light-switch` = TRUE, package = "thistemplate")
+  for (key in names(defaults)) {
+    if (is.null(site$template[[key]])) site$template[[key]] <- defaults[[key]]
   }
 
-  if (!file.exists(pkgdown_path)) {
-    yaml_content <- list(
-      template = list(
-        bootstrap = 5,
-        `light-switch` = TRUE,
-        package = "thistemplate"
-      )
-    )
-
-    yaml_content$navbar <- list(
-      structure = list(
-        left = c("articles", "reference", "tutorials", "news"),
-        right = c("github", author, "lightswitch")
-      ),
-      components = list(
-        github = list(
-          icon = "fab fa-github fa-lg",
-          href = github_url,
-          "aria-label" = "GitHub"
-        )
-      )
-    )
-
-    yaml::write_yaml(yaml_content, pkgdown_path)
-    cli::cli_alert_success(
-      "Created {.file _pkgdown.yml} with {.pkg thistemplate} configuration"
-    )
-  } else {
-    yaml_content <- yaml::read_yaml(pkgdown_path)
-
-    if (is.null(yaml_content$template)) {
-      yaml_content$template <- list()
-    }
-    if (is.null(yaml_content$template$package)) {
-      yaml_content$template$package <- "thistemplate"
-    }
-    if (is.null(yaml_content$template$`light-switch`)) {
-      yaml_content$template$`light-switch` <- TRUE
-    }
-    if (is.null(yaml_content$template$bootstrap)) {
-      yaml_content$template$bootstrap <- 5
-    }
-
-    if (
-      !is.null(yaml_content$navbar) && !is.null(yaml_content$navbar$structure)
-    ) {
-      right <- yaml_content$navbar$structure$right
-      if (is.null(right)) {
-        right <- character()
-      }
-      if (!"lightswitch" %in% right) {
-        yaml_content$navbar$structure$right <- c(right, "lightswitch")
-      }
-    }
-
-    yaml_content$navbar$components$github <- list(
+  urls <- desc$get_urls()
+  github <- grep("^https?://github[.]com/[^/]+/[^/]+", urls, value = TRUE)
+  if (length(github) && is.null(site$navbar$components$github)) {
+    site$navbar$components$github <- list(
       icon = "fab fa-github fa-lg",
-      href = github_url,
+      href = github[[1]],
       "aria-label" = "GitHub"
     )
-
-    yaml::write_yaml(yaml_content, pkgdown_path)
-    cli::cli_alert_success(
-      "Updated {.file {pkgdown_path}} with {.pkg thistemplate} configuration"
+  }
+  if (is.null(site$navbar$structure)) {
+    site$navbar$structure <- list(
+      left = c("articles", "reference", "tutorials", "news"),
+      right = if (length(github)) "github" else character()
     )
   }
+  right <- site$navbar$structure$right
+  if (isTRUE(site$template$`light-switch`) && !"lightswitch" %in% right) {
+    site$navbar$structure$right <- c(right, "lightswitch")
+  }
 
-  desc <- desc::description$new("DESCRIPTION")
-  desc$set("Config/Needs/website", "mengxu98/thistemplate")
+  field <- "Config/Needs/website"
+  current <- desc$get(field)
+  if (is.na(current)) current <- ""
+  packages <- trimws(strsplit(current, ",", fixed = TRUE)[[1]])
+  packages <- unique(packages[nzchar(packages)])
+  if (!any(grepl("^(.*::)?(mengxu98/)?thistemplate($|[@# (])", packages))) {
+    packages <- c(packages, "mengxu98/thistemplate")
+  }
+  desc$set("Config/Needs/website", paste(packages, collapse = ", "))
+  yaml::write_yaml(site, path)
   desc$write()
-  cli::cli_alert_success(
-    "Updated {.file DESCRIPTION} with {.pkg thistemplate} dependency"
-  )
-
+  cli_alert_success("Updated {.file {path}} and {.file DESCRIPTION}")
   invisible(TRUE)
 }
