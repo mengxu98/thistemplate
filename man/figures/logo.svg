@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="600" viewBox="0 0 520 600">
+  <defs><clipPath id="hc"><path d="M 240.95 45.00 Q 260.00 34.00 279.05 45.00 L 471.31 156.00 Q 490.36 167.00 490.36 189.00 L 490.36 411.00 Q 490.36 433.00 471.31 444.00 L 279.05 555.00 Q 260.00 566.00 240.95 555.00 L 48.69 444.00 Q 29.64 433.00 29.64 411.00 L 29.64 189.00 Q 29.64 167.00 48.69 156.00 Z"/></clipPath></defs>
+  <path d="M 235.75 28.00 Q 260.00 14.00 284.25 28.00 L 483.43 143.00 Q 507.68 157.00 507.68 185.00 L 507.68 415.00 Q 507.68 443.00 483.43 457.00 L 284.25 572.00 Q 260.00 586.00 235.75 572.00 L 36.57 457.00 Q 12.32 443.00 12.32 415.00 L 12.32 185.00 Q 12.32 157.00 36.57 143.00 Z" fill="#14314A"/>
+  <path d="M 240.95 45.00 Q 260.00 34.00 279.05 45.00 L 471.31 156.00 Q 490.36 167.00 490.36 189.00 L 490.36 411.00 Q 490.36 433.00 471.31 444.00 L 279.05 555.00 Q 260.00 566.00 240.95 555.00 L 48.69 444.00 Q 29.64 433.00 29.64 411.00 L 29.64 189.00 Q 29.64 167.00 48.69 156.00 Z" fill="#F7FAFC"/>
+  <g clip-path="url(#hc)">
+    <g transform="translate(8, -10)">
+      <!-- 1. Outermost Royal Violet sheet -->
+      <path d="M 212 368 C 262 352, 316 350, 362 356 C 386 359, 400 347, 405 324 L 426 206 C 428 194, 421 186, 409 188 L 296 290 C 262 322, 236 352, 212 368 Z" fill="#5E4FA2"/>
+
+      <!-- 2. Middle Cerulean Blue sheet (uniform smooth halo carves silky parallel gap over Violet) -->
+      <path d="M 222 353 C 262 332, 306 325, 348 327 C 372 328, 386 316, 391 294 L 410 180 C 412 168, 404 160, 392 163 L 286 270 C 256 306, 238 334, 222 353 Z" fill="#F7FAFC" stroke="#F7FAFC" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 222 353 C 262 332, 306 325, 348 327 C 372 328, 386 316, 391 294 L 410 180 C 412 168, 404 160, 392 163 L 286 270 C 256 306, 238 334, 222 353 Z" fill="#3B77BC"/>
+
+      <!-- 3. Innermost Jade Teal sheet (uniform smooth halo carves silky parallel gap over Blue) -->
+      <path d="M 228 336 C 260 311, 296 299, 333 298 C 356 297, 369 286, 374 265 L 389 157 C 391 145, 383 138, 370 142 L 232 208 Z" fill="#F7FAFC" stroke="#F7FAFC" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 228 336 C 260 311, 296 299, 333 298 C 356 297, 369 286, 374 265 L 389 157 C 391 145, 383 138, 370 142 L 232 208 Z" fill="#198588"/>
+
+      <!-- 4. Sweeping bottom-left Jade Teal ribbon -->
+      <path d="M 86 376 C 122 334, 178 322, 228 336 L 220 350 C 174 342, 126 353, 86 376 Z" fill="#198588"/>
+
+      <!-- 5. Front dark-navy Left Page -->
+      <path d="M 106 164 C 148 174, 190 189, 228 210
+               L 228 334 C 192 316, 146 314, 106 334 Z"
+            fill="#14314A"/>
+
+      <!-- 6. Front pure-white Right Page with crisp dark-navy outline -->
+      <path d="M 228 210 L 330 133 C 334 130, 338 133, 338 138
+               L 338 258 C 338 263, 335 266, 330 269
+               L 228 334 Z"
+            fill="#FFFFFF" stroke="#14314A" stroke-width="6" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="260" y="438" font-family="Times, 'Times New Roman', Georgia, serif" font-size="73" font-weight="700" font-style="italic"
+        letter-spacing="-1.0" fill="#14314A" text-anchor="middle">thistemplate</text>
+</svg>
