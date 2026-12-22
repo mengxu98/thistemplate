@@ -1,40 +1,36 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 25.0.1, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="_layer_1" xmlns:serif="http://www.serif.com/"
-	 xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" viewBox="0 0 727.2 825.4"
-	 style="enable-background:new 0 0 727.2 825.4;" xml:space="preserve">
-<style type="text/css">
-	.st0{fill:url(#SVGID_1_);}
-	.st1{font-family:'TimesNewRomanPS-BoldItalicMT';}
-	.st2{font-size:120px;}
-	.st3{fill:#D5D6D7;}
-	.st4{fill:none;stroke:#23272B;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
-	.st5{fill:#303438;stroke:#D5D6D7;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
-	.st6{fill:none;stroke:#D5D6D7;stroke-width:3;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
-	.st7{fill:none;stroke:#212529;stroke-width:5;stroke-linecap:round;stroke-linejoin:round;stroke-miterlimit:10;}
-</style>
-<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="194.4536" y1="110.8825" x2="532.7366" y2="696.8058">
-	<stop  offset="0" style="stop-color:#FFFFFF"/>
-	<stop  offset="0.2007" style="stop-color:#C0C2C3"/>
-	<stop  offset="0.4048" style="stop-color:#888A8C"/>
-	<stop  offset="0.5941" style="stop-color:#5C5F61"/>
-	<stop  offset="0.7624" style="stop-color:#3C3F43"/>
-	<stop  offset="0.9034" style="stop-color:#282C30"/>
-	<stop  offset="1" style="stop-color:#212529"/>
-</linearGradient>
-<path class="st0" d="M683.6,198L381.9,23.8c-11.3-6.5-25.3-6.5-36.6,0L43.6,198c-11.3,6.5-18.3,18.6-18.3,31.7v348.4
-	c0,13.1,7,25.2,18.3,31.7l301.7,174.1c11.3,6.5,25.3,6.5,36.6,0l301.7-174.2c11.3-6.5,18.3-18.6,18.3-31.7V229.6
-	C701.9,216.6,695,204.5,683.6,198z"/>
-<text transform="matrix(1 0 0 1 63.5999 604.774)"><tspan x="0" y="0" class="st1 st2">this</tspan><tspan x="180.1" y="0" class="st3 st1 st2">template</tspan></text>
-<g>
-	<path class="st4" d="M451.2,497.4H103.5c-8.7,0-15.7-7-15.7-15.7V251c0-8.7,7-15.7,15.7-15.7h347.7c8.7,0,15.7,7,15.7,15.7v230.7
-		C466.9,490.3,459.9,497.4,451.2,497.4z"/>
-	<path class="st5" d="M624.4,497.4h-98.2c-8.3,0-15-6.7-15-15V250.3c0-8.3,6.7-15,15-15h98.2c8.3,0,15,6.7,15,15v232.1
-		C639.4,490.6,632.7,497.4,624.4,497.4z"/>
-	<path class="st6" d="M446.9,275.6l-33.2-19.2c-1.2-0.7-2.8-0.7-4,0l-33.2,19.2c-1.2,0.7-2,2-2,3.5v38.4c0,1.4,0.8,2.8,2,3.5
-		l33.2,19.2c1.2,0.7,2.8,0.7,4,0l33.2-19.2c1.2-0.7,2-2,2-3.5v-38.4C448.9,277.7,448.2,276.3,446.9,275.6z"/>
-	<line class="st7" x1="120.7" y1="302.1" x2="270.6" y2="302.1"/>
-	<line class="st7" x1="120.7" y1="366.3" x2="240.3" y2="366.3"/>
-	<line class="st7" x1="120.7" y1="430.5" x2="333.3" y2="430.5"/>
-</g>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="520" height="600" viewBox="0 0 520 600">
+  <defs><clipPath id="hc"><path d="M 240.95 45.00 Q 260.00 34.00 279.05 45.00 L 471.31 156.00 Q 490.36 167.00 490.36 189.00 L 490.36 411.00 Q 490.36 433.00 471.31 444.00 L 279.05 555.00 Q 260.00 566.00 240.95 555.00 L 48.69 444.00 Q 29.64 433.00 29.64 411.00 L 29.64 189.00 Q 29.64 167.00 48.69 156.00 Z"/></clipPath></defs>
+  <path d="M 235.75 28.00 Q 260.00 14.00 284.25 28.00 L 483.43 143.00 Q 507.68 157.00 507.68 185.00 L 507.68 415.00 Q 507.68 443.00 483.43 457.00 L 284.25 572.00 Q 260.00 586.00 235.75 572.00 L 36.57 457.00 Q 12.32 443.00 12.32 415.00 L 12.32 185.00 Q 12.32 157.00 36.57 143.00 Z" fill="#14314A"/>
+  <path d="M 240.95 45.00 Q 260.00 34.00 279.05 45.00 L 471.31 156.00 Q 490.36 167.00 490.36 189.00 L 490.36 411.00 Q 490.36 433.00 471.31 444.00 L 279.05 555.00 Q 260.00 566.00 240.95 555.00 L 48.69 444.00 Q 29.64 433.00 29.64 411.00 L 29.64 189.00 Q 29.64 167.00 48.69 156.00 Z" fill="#F7FAFC"/>
+  <g clip-path="url(#hc)">
+    <g transform="translate(8, -10)">
+      <!-- 1. Outermost Royal Violet sheet -->
+      <path d="M 212 368 C 262 352, 316 350, 362 356 C 386 359, 400 347, 405 324 L 426 206 C 428 194, 421 186, 409 188 L 296 290 C 262 322, 236 352, 212 368 Z" fill="#5E4FA2"/>
+
+      <!-- 2. Middle Cerulean Blue sheet (uniform smooth halo carves silky parallel gap over Violet) -->
+      <path d="M 222 353 C 262 332, 306 325, 348 327 C 372 328, 386 316, 391 294 L 410 180 C 412 168, 404 160, 392 163 L 286 270 C 256 306, 238 334, 222 353 Z" fill="#F7FAFC" stroke="#F7FAFC" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 222 353 C 262 332, 306 325, 348 327 C 372 328, 386 316, 391 294 L 410 180 C 412 168, 404 160, 392 163 L 286 270 C 256 306, 238 334, 222 353 Z" fill="#3B77BC"/>
+
+      <!-- 3. Innermost Jade Teal sheet (uniform smooth halo carves silky parallel gap over Blue) -->
+      <path d="M 228 336 C 260 311, 296 299, 333 298 C 356 297, 369 286, 374 265 L 389 157 C 391 145, 383 138, 370 142 L 232 208 Z" fill="#F7FAFC" stroke="#F7FAFC" stroke-width="13" stroke-linejoin="round" stroke-linecap="round"/>
+      <path d="M 228 336 C 260 311, 296 299, 333 298 C 356 297, 369 286, 374 265 L 389 157 C 391 145, 383 138, 370 142 L 232 208 Z" fill="#198588"/>
+
+      <!-- 4. Sweeping bottom-left Jade Teal ribbon -->
+      <path d="M 86 376 C 122 334, 178 322, 228 336 L 220 350 C 174 342, 126 353, 86 376 Z" fill="#198588"/>
+
+      <!-- 5. Front dark-navy Left Page -->
+      <path d="M 106 164 C 148 174, 190 189, 228 210
+               L 228 334 C 192 316, 146 314, 106 334 Z"
+            fill="#14314A"/>
+
+      <!-- 6. Front pure-white Right Page with crisp dark-navy outline -->
+      <path d="M 228 210 L 330 133 C 334 130, 338 133, 338 138
+               L 338 258 C 338 263, 335 266, 330 269
+               L 228 334 Z"
+            fill="#FFFFFF" stroke="#14314A" stroke-width="6" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <text x="260" y="438" font-family="Times, 'Times New Roman', Georgia, serif" font-size="73" font-weight="700" font-style="italic"
+        letter-spacing="-1.0" fill="#14314A" text-anchor="middle">thistemplate</text>
 </svg>
