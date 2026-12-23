@@ -15,14 +15,24 @@
 use_thistemplate <- function() {
   desc <- desc::description$new("DESCRIPTION")
   paths <- c("_pkgdown.yml", "inst/pkgdown/_pkgdown.yml")
-  path <- if (file.exists(paths[1]) || !file.exists(paths[2])) paths[1] else paths[2]
+  path <- if (file.exists(paths[1]) || !file.exists(paths[2])) {
+    paths[1]
+  } else {
+    paths[2]
+  }
   site <- if (file.exists(path)) yaml::read_yaml(path) else list()
-  if (is.null(site)) site <- list()
+  if (is.null(site)) {
+    site <- list()
+  }
   if (!is.list(site) || !is.null(site$template) && !is.list(site$template)) {
     cli_abort("Invalid template configuration in {.file {path}}")
   }
 
-  defaults <- list(bootstrap = 5, `light-switch` = TRUE, package = "thistemplate")
+  defaults <- list(
+    bootstrap = 5,
+    `light-switch` = TRUE,
+    package = "thistemplate"
+  )
   for (key in names(defaults)) {
     if (is.null(site$template[[key]])) site$template[[key]] <- defaults[[key]]
   }
@@ -49,7 +59,9 @@ use_thistemplate <- function() {
 
   field <- "Config/Needs/website"
   current <- desc$get(field)
-  if (is.na(current)) current <- ""
+  if (is.na(current)) {
+    current <- ""
+  }
   packages <- trimws(strsplit(current, ",", fixed = TRUE)[[1]])
   packages <- unique(packages[nzchar(packages)])
   if (!any(grepl("^(.*::)?(mengxu98/)?thistemplate($|[@# (])", packages))) {
